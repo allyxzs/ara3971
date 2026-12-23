@@ -1,0 +1,33 @@
+{
+ "n": 3971,
+ "name": "Freelance Month Scenarios",
+ "function": "local scenario simulator for freelance cash flow with side-by-side comparison and charts",
+ "palette": "#c4b5fd",
+ "layout": "grid",
+ "port": 39710,
+ "defaults": [
+  6000.0,
+  3000.0,
+  7.0,
+  1.0
+ ],
+ "result": [
+  43611.5,
+  42000.0,
+  1611.5,
+  12.0
+ ],
+ "inputs": [
+  "Starting amount",
+  "Monthly contribution",
+  "Assumed annual rate (%)",
+  "Years in the scenario"
+ ],
+ "outputs": [
+  "Final amount in the scenario",
+  "Total contributed by you",
+  "Growth from the assumed rate",
+  "Months simulated"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"44\" cy=\"46\" r=\"26\" fill=\"#c4b5fd\"/><circle cx=\"80\" cy=\"58\" r=\"20\" fill=\"#c4b5fd\" opacity=\".65\"/><path d=\"M44 68 V106 M80 74 V106 M14 106 H106\" stroke=\"#c4b5fd\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>"
+}
