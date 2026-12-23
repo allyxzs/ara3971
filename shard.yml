@@ -1,0 +1,10 @@
+name: ara3971
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Freelance Month Scenarios — local scenario simulator for freelance cash flow with side-by-side comparison and charts (ARA 3971, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3971:
+    main: src/main.cr
